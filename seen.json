@@ -12250,5 +12250,71 @@
     "source": "オートメーション新聞",
     "published": "2026-12-01",
     "first_seen_at": "2026-12-02T18:04:08.370574+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1796036126-706284": {
+    "title": "2026.12.04 ロボットか専用装置か、工作機械の最適解は？【後編】／JIMTOF2026 10月26日～31日の６日間、都内の東京ビッグサイトで日本最大の工作機械展「第33回日本国際工作機械見本市（JIMTOF2026）」が開かれた。製造業の人手不足……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-04",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1796105249-959055": {
+    "title": "2026.12.04 双腕型のAI協働ロボットを発売、両手での複雑な作業に対応／安川電機 安川電機は12月１日、人工知能（AI）用の画像処理装置（GPU）を搭載する双腕型の協働ロボット「MOTOMAN NEXT（モートマンネクスト）-NHC10DE」……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-04",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1795677755-113814": {
+    "title": "2026.12.03 ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026 10月26日～31日の６日間、都内の東京ビッグサイトで日本最大の工作機械展「第33回日本国際工作機械見本市（JIMTOF2026）」が開かれた。製造業の人手不足……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html": {
+    "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+    "source": "MONOist_ロボット",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news047.html": {
+    "title": "シェフラーが5MPa加圧の車載全固体電池モジュールを公開、ヒューマノイド向けも",
+    "source": "MONOist_ロボット",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news069.html": {
+    "title": "マクセルが半導体向けテープ増産、京都事業所の生産能力を約2倍に",
+    "source": "MONOist_FA",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news052.html": {
+    "title": "DNPがガラスコア基板に430億円投資、2030年度量産",
+    "source": "MONOist_FA",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news023.html": {
+    "title": "東洋エンジニアリング、タイのアセチレンブラック製造設備が完成",
+    "source": "MONOist_FA",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news049.html": {
+    "title": "必要膜面積を求める膜分離の設計／Wrikeが示す自律AIとSPMによる製造現場の刷新",
+    "source": "MONOist_FA",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html": {
+    "title": "半導体開発サイクルを半減へ アプライドマテリアルズが「EPIC」で挑む革新",
+    "source": "MONOist_FA",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/03/news004.html": {
+    "title": "必要膜面積を求める膜分離の設計計算",
+    "source": "MONOist_FA",
+    "published": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:01:34.089074+00:00"
   }
 }

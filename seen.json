@@ -12472,5 +12472,95 @@
     "source": "オートメーション新聞",
     "published": "2026-12-09",
     "first_seen_at": "2026-12-09T07:33:14.890953+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1796282285-913494": {
+    "title": "2026.12.10 全国フォーラムを開催、新制度の企業会員は40社に／RINGプロジェクト 全国ロボット・地域連携ネットワーク（略称RING＜リング＞プロジェクト、主査・松元明弘東洋大学教授）は11月11日、大阪市内で「RINGプロジェクト全国フォーラ……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/10/news053.html": {
+    "title": "30分でドローン基本機能を実装可能に NXPの統合型ロボティクス基盤とは何か",
+    "source": "MONOist_ロボット",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/10/news056.html": {
+    "title": "日機装が新たなダイボンダー、シンタリング装置との一貫提案でライン立ち上げ支援",
+    "source": "MONOist_FA",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/10/news063.html": {
+    "title": "アンモニアで動く輸送船「いざなみ」／ドローンの基本機能の実装が30分で!?",
+    "source": "MONOist_FA",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/10/news051.html": {
+    "title": "ウエハーやパネルをこすらず“車庫入れ”、オムロンが半導体搬送向けセンシング技術",
+    "source": "MONOist_FA",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111442/": {
+    "title": "アルプスアルパインと安川電機、ロボットハンド用触覚センサーを共同開発",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111373/": {
+    "title": "第50回 SEMICON Japan 2026 12月9〜11日東京ビッグサイトで開催 半導体 これまでの50年 これからの50年",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111446/": {
+    "title": "オーム電機、ケーブルホルダー連結タイプ発売 最大直径32mmまで連結可能",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111450/": {
+    "title": "スター精機、射出成形品取出ロボット「LMシリーズ」発売モジュール設計、制御・通信方式も一新",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111465/": {
+    "title": "富士電機、EtherCAT」対応の低圧インバータ「FRENIC-Ace（E3N-XCシリーズ）」発売 半導体製造装置や精密機械向け",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111389/": {
+    "title": "日本精工（東1ホール E1408）トライボロジーソリューションで理想の動きを共に実現【SEMICON Japan 2026特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111385/": {
+    "title": "ifm efector（東7ホール E7503）設備を止めないセンシングを提案【SEMICON Japan 2026特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111380/": {
+    "title": "パナソニック インダストリー（西ホール1階 W1330）半導体製造の進化を支える、材料からデバイスまで。【SEMICON Japan 2026特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111376/": {
+    "title": "パトライト（東8ホールE8427）工場の自動化や設備稼働率向上に貢献する「見える化ソリューション」【SEMICON Japan 2026特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111367/": {
+    "title": "アドバンテック（東7ホール W3410） 半導体製造現場のAX化を提案【SEMICON Japan 2026特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-10",
+    "first_seen_at": "2026-12-10T11:10:06.807582+00:00"
   }
 }

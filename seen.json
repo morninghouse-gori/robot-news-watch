@@ -13048,5 +13048,41 @@
     "source": "オートメーション新聞",
     "published": "2026-12-22",
     "first_seen_at": "2026-12-22T03:44:03.125489+00:00"
+  },
+  "https://newswitch.jp/p/51176": {
+    "title": "フィジカルAI追い風…ロボ需要高まる、ヒト型国産化へ開発活発",
+    "source": "ニュースイッチ_産業用ロボット",
+    "published": "不明",
+    "first_seen_at": "2026-12-23T03:11:57.236293+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1797236944-654382": {
+    "title": "2026.12.23 大阪でROBONEXTが初開催 12月２日～４日の３日間、大阪市住之江区のインテックス大阪４～６号館でロボットの展示会「ROBONEXT（ロボネクスト）」が開かれた。「ロボットをもっと身近に、……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-23",
+    "first_seen_at": "2026-12-23T03:11:57.236293+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/23/news058.html": {
+    "title": "実用化が進む船舶のクルーズコントロール／DNPとアトムが国産ヒューマノイドで協業",
+    "source": "MONOist_FA",
+    "published": "2026-12-23",
+    "first_seen_at": "2026-12-23T03:11:57.236293+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/23/news050.html": {
+    "title": "「OTセキュリティ」への投資が急務 アクセンチュアとDragosが語るAI時代の脅威",
+    "source": "MONOist_FA",
+    "published": "2026-12-23",
+    "first_seen_at": "2026-12-23T03:11:57.236293+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/23/news011.html": {
+    "title": "なぜ印刷のDNPが国産ヒューマノイドに 出版／車載のノウハウはどこで生きるか",
+    "source": "MONOist_FA",
+    "published": "2026-12-23",
+    "first_seen_at": "2026-12-23T03:11:57.236293+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/22/news067.html": {
+    "title": "タムロン、ソニーからの完全子会社化提案の検討を終了",
+    "source": "MONOist_FA",
+    "published": "2026-12-22",
+    "first_seen_at": "2026-12-23T03:11:57.236293+00:00"
   }
 }

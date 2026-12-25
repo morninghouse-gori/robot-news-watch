@@ -13162,5 +13162,65 @@
     "source": "オートメーション新聞",
     "published": "2026-12-23",
     "first_seen_at": "2026-12-24T03:04:21.045470+00:00"
+  },
+  "https://newswitch.jp/p/51186": {
+    "title": "中国で生産、ガソリン車並み価格に…EMTが来春軽EV投入",
+    "source": "ニュースイッチ_産業用ロボット",
+    "published": "不明",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1797494785-621070": {
+    "title": "イベント 2026.12.25 ロボット関連のPSを本社で開催／三機 技術商社の三機（名古屋市熱田区、木島正人社長）は12月15日と16日の２日間、ロボット関連のプライベートショー（PS）「ROBO PRIDE show 3.0（……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html": {
+    "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
+    "source": "MONOist_ロボット",
+    "published": "2026-12-24",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/25/news067.html": {
+    "title": "日本にはテスラと同じ学びのサイクルがあった／国内初拠点「imec Hokkaido」発足",
+    "source": "MONOist_FA",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/25/news054.html": {
+    "title": "京セラが部品事業に5年で7100億円投資、光通信や埋め込みMLCCでAI需要狙う",
+    "source": "MONOist_FA",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/25/news057.html": {
+    "title": "“半導体ハーモニー”を東京でも 東北大と三井不動産が都心に共用試作拠点",
+    "source": "MONOist_FA",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111636/": {
+    "title": "フエニックス・コンタクト 電源用SPDクラスⅠ「FLT－SPP」カーボンスパークギャップ採用【雷害対策特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-24",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111707/": {
+    "title": "NSK、ロボット向けアクチュエータに小型・大型を追加 QDDアクチュエータを新開発",
+    "source": "オートメーション新聞",
+    "published": "2026-12-24",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111692/": {
+    "title": "JEMIMA、「電気計測器の中期見通し2026年〜2030年」2026年度は1兆1838億円 以降も緩やかな成長へ半導体・IC測定器、電気計測器は強い伸び",
+    "source": "オートメーション新聞",
+    "published": "2026-12-24",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111697/": {
+    "title": "現役生産技術シマタケの 「電気エンジニアのツボ」出張版⑱「便利」と「安全」のバランス",
+    "source": "オートメーション新聞",
+    "published": "2026-12-24",
+    "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
   }
 }

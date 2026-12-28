@@ -13222,5 +13222,83 @@
     "source": "オートメーション新聞",
     "published": "2026-12-24",
     "first_seen_at": "2026-12-25T02:56:22.799498+00:00"
+  },
+  "https://www.robot-digest.com/newarticle/?id=1797225380-593648": {
+    "title": "連載 2026.12.28 [実践！ リスキリング:第２シリーズ]第３回：簡単だけれど、四苦八苦 職業能力の再開発を指すリスキリング。「実践！ リスキリング」では、担当記者がスキルの習得に挑む。いよいよ、ファナックアカデミの「協働ロボットCRX 基本・活用コ……",
+    "source": "robot_digest_新着",
+    "published": "2026-12-28",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/28/news018.html": {
+    "title": "ヒューマノイド時代に向けた、真空吸着の制御と知能化",
+    "source": "MONOist_ロボット",
+    "published": "2026-12-28",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/25/news077.html": {
+    "title": "川崎重工／ミスミ／ugo、NEDO事業でロボットソフトウェア流通基盤構築へ",
+    "source": "MONOist_ロボット",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/28/news001.html": {
+    "title": "夜が明ける 今日も一日 異常なし――製造業“あるある”かるた【や行】絵札公開!!",
+    "source": "MONOist_FA",
+    "published": "2026-12-28",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/25/news082.html": {
+    "title": "金属3Dプリンタで航空宇宙向け部品を量産、NTTデータザムが出雲に新工場",
+    "source": "MONOist_FA",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://monoist.itmedia.co.jp/mn/articles/2612/25/news071.html": {
+    "title": "課題は「配線工数」「品質」、ねじレス端子台採用は76.6％ 制御盤関係者に調査",
+    "source": "MONOist_FA",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111595/": {
+    "title": "横河電機、生産スケジューラ開発のフレクシェを子会社化",
+    "source": "オートメーション新聞",
+    "published": "2026-12-27",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111662/": {
+    "title": "三菱マテリアル ラインサージプロテクタ「ライトル LTPシリーズ」【雷害対策特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-27",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111602/": {
+    "title": "オプテックスグループ、アイテックシステムを完全子会社化 検査用照明事業を強化",
+    "source": "オートメーション新聞",
+    "published": "2026-12-27",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111658/": {
+    "title": "音羽電機工業 信号回線用SPD「PRO-MONIシリーズ」人と地球にやさしいSPD【雷害対策特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-26",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111640/": {
+    "title": "横河電機 高速応答・高耐量形計装用避雷器「AR2シリーズ」プラグイン構造でメンテ、交換が容易【雷害対策特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111711/": {
+    "title": "アドバンテック、AMD Ryzen AI Embedded P100シリーズ搭載のエッジAI向けボード3製品を発売",
+    "source": "オートメーション新聞",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111605/": {
+    "title": "シュマルツ、富士ソフトとフィジカルAI分野で協業を開始",
+    "source": "オートメーション新聞",
+    "published": "2026-12-25",
+    "first_seen_at": "2026-12-28T02:43:50.145443+00:00"
   }
 }

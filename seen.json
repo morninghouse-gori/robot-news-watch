@@ -13336,5 +13336,17 @@
     "source": "オートメーション新聞",
     "published": "2026-12-28",
     "first_seen_at": "2026-12-29T04:35:12.430132+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111715/": {
+    "title": "アドバンテック、NVIDIA Jetson搭載MIC-AIシリーズとCODESYSの統合ソリューション発売 フィジカルAI開発を効率化",
+    "source": "オートメーション新聞",
+    "published": "2026-12-29",
+    "first_seen_at": "2026-12-30T03:20:45.254931+00:00"
+  },
+  "https://www.automation-news.jp/2026/12/111670/": {
+    "title": "相原電機 耐雷トランス「SSTシリーズ」誘導雷の電圧を極限まで低減【雷害対策特集】",
+    "source": "オートメーション新聞",
+    "published": "2026-12-29",
+    "first_seen_at": "2026-12-30T03:20:45.254931+00:00"
   }
 }
